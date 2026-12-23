@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="315" android:startColor="#D8E9B9"
+                android:centerColor="#A6C99B" android:endColor="#69977B" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/tripmate_splash_mark"
+        android:width="216dp" android:height="216dp" android:gravity="center" />
+</layer-list>

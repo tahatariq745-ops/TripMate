@@ -1,0 +1,23 @@
+// Bundled local images, optimized from the supplied photo ZIP.
+const installedPhotoAssets = <String>{
+  'hunza',
+  'attabad',
+  'skardu',
+  'murree',
+  'islamabad',
+  'gilgit',
+  'fairy_meadows',
+  'deosai',
+  'baltit',
+  'hiking',
+  'mountain_sunset',
+  'khunjerab',
+  'eagles_nest',
+  'kalam',
+  'lahore',
+  'nathia_gali',
+  'passu',
+  'shigar',
+  'upper_kachura',
+  'naran',
+};

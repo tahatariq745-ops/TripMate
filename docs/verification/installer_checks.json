@@ -1,0 +1,20 @@
+{
+  "checks_passed": 14,
+  "checks": [
+    "Applies over M01.1 in a path with spaces; images, local catalogue and lockfile stay byte-identical",
+    "Second application is idempotent with no new backup or file changes",
+    "Rollback stops before any mutation when a later code edit exists",
+    "Rollback preserves later edits to a font added by the updater",
+    "A modified backup manifest cannot redirect rollback operations",
+    "Rollback restores exact previous bytes, removes only added files, and is itself idempotent",
+    "Existing fonts, custom font configuration and all font-family declarations are preserved",
+    "A custom source edit blocks the entire update without overwriting anything",
+    "Modified payload fails checksum verification before touching project files",
+    "Modified manifest is rejected against the installer-pinned checksum",
+    "Modified rollback script is rejected before installation",
+    "Symlink/reparse-point paths cannot redirect writes outside the selected project",
+    "Dangling symlink paths are rejected before new files can be written",
+    "iOS callback/GPS Info.plist is included, installed exactly and restored; frozen SQL hash matches."
+  ],
+  "runtime": "PowerShell 7 on Linux; scripts target Windows PowerShell 5.1 syntax too"
+}

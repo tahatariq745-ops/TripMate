@@ -1,0 +1,139 @@
+00:00 +0: loading TripMate_V8/test/v8_sync_test.dart
+00:00 +0: TripMate_V8/test/v8_sync_test.dart: canonical hashes ignore object key order but preserve participant order
+00:00 +1: TripMate_V8/test/v8_sync_test.dart: codec separates private data and replaces only the signed-in member ID
+00:00 +2: TripMate_V8/test/v8_sync_test.dart: create syncs shared and private records and preserves open Trip identity
+00:00 +3: TripMate_V8/test/v8_sync_test.dart: offline drafts survive a new controller and sync on reconnection
+00:00 +4: TripMate_V8/test/v8_sync_test.dart: existing cloud preferences load before local defaults can overwrite them
+00:00 +5: TripMate_V8/test/v8_sync_test.dart: concurrent shared edits preserve the draft and require explicit resolution
+00:00 +6: TripMate_V8/test/v8_sync_test.dart: explicit keep local uses latest revision and never blind-overwrites
+00:00 +7: TripMate_V8/test/v8_sync_test.dart: remote deletion retains unsynced draft but cannot recreate revoked trip
+00:00 +8: TripMate_V8/test/v8_sync_test.dart: delete conflicts can restore the newer cloud trip
+00:00 +9: TripMate_V8/test/v8_sync_test.dart: account switch ignores a late snapshot from the previous account
+00:00 +10: TripMate_V8/test/v8_sync_test.dart: explicit sign-out clears only that account cache behind queued writes
+00:00 +11: TripMate_V8/test/v8_sync_test.dart: account switching resets appearance before adopting the next account defaults
+00:00 +12: TripMate_V8/test/v8_sync_test.dart: settlement locking creates a resolvable conflict without changing the trip revision
+00:00 +13: TripMate_V8/test/m01_auth_ui_test.dart: Live signup validates before sending and waits for confirmation
+00:00 +14: TripMate_V8/test/m01_auth_ui_test.dart: Live signup validates before sending and waits for confirmation
+00:08 +15: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:10 +16: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:12 +17: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:13 +18: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:13 +19: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:14 +20: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:15 +21: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:16 +22: TripMate_V8/test/widget_test.dart: Splash, onboarding, demo navigation and dark mode
+00:17 +23: TripMate_V8/test/widget_test.dart: Demo admin can enter separate console from named login route
+00:19 +24: TripMate_V8/test/v4_design_test.dart: Trip form offers purpose and group traveller count
+00:23 +25: TripMate_V8/test/widget_test.dart: Phone layout and wide browser preview keep navigation compact
+00:24 +26: TripMate_V8/test/widget_test.dart: Phone layout and wide browser preview keep navigation compact
+00:24 +27: TripMate_V8/test/v4_design_test.dart: Itinerary combines weather and reminder records
+00:25 +28: TripMate_V8/test/widget_test.dart: Google preview is cancellable and enters only a local demo profile
+00:25 +29: TripMate_V8/test/widget_test.dart: Google preview is cancellable and enters only a local demo profile
+00:27 +30: TripMate_V8/test/widget_test.dart: Google preview is cancellable and enters only a local demo profile
+00:27 +31: TripMate_V8/test/widget_test.dart: Google preview is cancellable and enters only a local demo profile
+00:27 +32: TripMate_V8/test/widget_test.dart: Google preview is cancellable and enters only a local demo profile
+00:27 +33: TripMate_V8/test/widget_test.dart: Google preview is cancellable and enters only a local demo profile
+00:27 +34: TripMate_V8/test/widget_test.dart: Google preview is cancellable and enters only a local demo profile
+00:27 +35: TripMate_V8/test/m01_repository_test.dart: Timed-out login retains its lock until the SDK actually finishes
+00:28 +36: TripMate_V8/test/widget_test.dart: Registration includes Google preview and email form
+00:28 +37: TripMate_V8/test/widget_test.dart: Registration includes Google preview and email form
+00:28 +38: TripMate_V8/test/widget_test.dart: Registration includes Google preview and email form
+00:28 +39: TripMate_V8/test/widget_test.dart: Registration includes Google preview and email form
+00:28 +40: TripMate_V8/test/widget_test.dart: Registration includes Google preview and email form
+00:30 +41: TripMate_V8/test/widget_test.dart: Registration includes Google preview and email form
+00:30 +42: TripMate_V8/test/widget_test.dart: Registration includes Google preview and email form
+00:30 +43: TripMate_V8/test/v6_navigation_test.dart: Wizard creates a real solo trip and retains entered information
+00:32 +44: TripMate_V8/test/v6_navigation_test.dart: Wizard creates a real solo trip and retains entered information
+00:32 +45: TripMate_V8/test/v6_navigation_test.dart: Wizard creates a real solo trip and retains entered information
+00:32 +46: TripMate_V8/test/v6_navigation_test.dart: Wizard creates a real solo trip and retains entered information
+00:34 +47: TripMate_V8/test/m01_session_test.dart: Recovery callback gates home and removes protected navigation
+00:35 +48: TripMate_V8/test/m01_session_test.dart: Recovery callback gates home and removes protected navigation
+00:36 +49: TripMate_V8/test/m01_session_test.dart: Recovery callback gates home and removes protected navigation
+00:44 +50: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:48 +51: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:48 +52: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:48 +53: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:48 +54: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:48 +55: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:48 +56: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:48 +57: TripMate_V8/test/v6_navigation_test.dart: Main tabs and scrolling at 320.0 x 568.0
+00:52 +58: TripMate_V8/test/m01_session_test.dart: Restored account has no samples; same-user refresh preserves drafts
+00:59 +59: TripMate_V8/test/m01_session_test.dart: Restored account has no samples; same-user refresh preserves drafts
+00:59 +60: TripMate_V8/test/m01_session_test.dart: Sign out closes nested account pages and isolates the next user
+01:03 +61: TripMate_V8/test/m01_session_test.dart: Sign out closes nested account pages and isolates the next user
+01:03 +62: TripMate_V8/test/m01_session_test.dart: Sign out closes nested account pages and isolates the next user
+01:03 +63: TripMate_V8/test/m01_recovery_ui_test.dart: New passwords must meet policy and match before submission
+01:04 +64: TripMate_V8/test/m01_session_test.dart: Live demo is isolated and real admin route has no demo login
+01:05 +65: TripMate_V8/test/m01_session_test.dart: Live demo is isolated and real admin route has no demo login
+01:06 +66: TripMate_V8/test/m01_session_test.dart: Live demo is isolated and real admin route has no demo login
+01:07 +67: TripMate_V8/test/m01_session_test.dart: Live demo is isolated and real admin route has no demo login
+01:07 +68: TripMate_V8/test/m01_session_test.dart: Live demo is isolated and real admin route has no demo login
+01:08 +69: TripMate_V8/test/m01_session_test.dart: Live demo is isolated and real admin route has no demo login
+01:11 +70: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +71: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +72: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +73: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +74: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +75: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +76: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +77: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +78: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +79: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +80: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +81: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:12 +82: TripMate_V8/test/v8_cloud_ui_test.dart: a cloud-restored destination can be edited without dropdown mismatch
+01:17 +83: TripMate_V8/test/v8_google_auth_test.dart: Google button launches without email fields and is disabled while busy
+01:19 +84: TripMate_V8/test/v8_google_auth_test.dart: Google button launches without email fields and is disabled while busy
+01:20 +85: TripMate_V8/test/v8_google_auth_test.dart: Google button launches without email fields and is disabled while busy
+01:20 +86: TripMate_V8/test/v8_cloud_ui_test.dart: large expense amounts remain scrollable at 320px and larger text
+01:20 +87: TripMate_V8/test/v8_google_auth_test.dart: Google sign-up capability handles failure and can be retried
+01:22 +88: TripMate_V8/test/v8_cloud_ui_test.dart: connected profile, invitations and sync scroll in dark mode at Size(320.0, 568.0)
+01:22 +89: TripMate_V8/test/v8_google_auth_test.dart: leaving the Google form while launch is pending does not update disposed state
+01:23 +90: TripMate_V8/test/v8_cloud_ui_test.dart: connected profile, invitations and sync scroll in dark mode at Size(390.0, 844.0)
+01:25 +91: TripMate_V8/test/v8_google_auth_test.dart: offline Google preview remains explicit and cancellation leaves the demo unchanged
+01:28 +92: TripMate_V8/test/m01_recovery_state_test.dart: An ordinary or absent session never establishes recovery state
+01:28 +93: TripMate_V8/test/m01_recovery_state_test.dart: Real recovery survives refresh and profile updates without extending TTL
+01:28 +94: TripMate_V8/test/m01_recovery_state_test.dart: Reload restores only the exact user and SDK session
+01:28 +95: TripMate_V8/test/m01_recovery_state_test.dart: Sign out, ordinary sign in and successful-flow clear remove recovery
+01:28 +96: TripMate_V8/test/m01_recovery_state_test.dart: Malformed, expired and future-dated saved flags fail closed
+01:28 +97: TripMate_V8/test/m01_recovery_state_test.dart: Serialized writes keep the newest callback after a delayed clear
+01:28 +98: TripMate_V8/test/m01_recovery_state_test.dart: A callback without session_id is usable only in memory for its exact token
+01:28 +99: TripMate_V8/test/m01_recovery_state_test.dart: Late storage reads cannot overwrite a new actual recovery callback
+01:28 +100: TripMate_V8/test/m01_recovery_state_test.dart: Storage failures never manufacture recovery or throw unhandled writes
+01:28 +101: TripMate_V8/test/expense_math_test.dart: sample balances reconcile and personal expenses are separate
+01:29 +102: TripMate_V8/test/expense_math_test.dart: one paisa remainder is allocated without losing money
+01:29 +103: TripMate_V8/test/expense_math_test.dart: adding a member does not change earlier expense shares
+01:29 +104: TripMate_V8/test/expense_math_test.dart: money parser validates exact decimal amounts
+01:29 +105: TripMate_V8/test/expense_math_test.dart: greeting and countdown use local calendar day
+01:29 +106: TripMate_V8/test/expense_math_test.dart: solo budget uses personal expenses
+01:30 +107: TripMate_V8/test/v8_cloud_repository_test.dart: A request carries the starting account token explicitly
+01:30 +108: TripMate_V8/test/v8_cloud_repository_test.dart: Changing accounts while session refresh is pending sends no RPC
+01:30 +109: TripMate_V8/test/v8_cloud_repository_test.dart: A late switch cannot repin an in-flight draft to the new account
+01:30 +110: TripMate_V8/test/v8_cloud_repository_test.dart: Raw database details never become user-facing failures
+01:30 +111: TripMate_V8/test/v7_refinement_test.dart: V7 registers 17 destination photographs and two onboarding assets
+01:30 +112: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +113: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +114: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +115: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +116: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +117: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +118: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +119: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +120: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +121: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:32 +122: TripMate_V8/test/v7_refinement_test.dart: Compact trip workspace opens expense module without changing balances
+01:34 +123: TripMate_V8/test/v8_weather_map_test.dart: live weather scrolls at 320 pixels with larger text and attribution
+01:34 +124: TripMate_V8/test/v7_refinement_test.dart: Offline map keeps save action visible on a short phone
+01:34 +125: TripMate_V8/test/v7_refinement_test.dart: Offline map keeps save action visible on a short phone
+01:35 +126: TripMate_V8/test/v8_weather_map_test.dart: live map keeps attribution and save visible, asks GPS only after a tap
+01:37 +127: TripMate_V8/test/v8_notification_test.dart: Reminder time preserves a Pakistan UTC offset and activity lead time
+01:37 +128: TripMate_V8/test/v8_notification_test.dart: Past, completed and orphaned activity reminders never become alarms
+01:37 +129: TripMate_V8/test/v8_notification_test.dart: Arrival plan is account scoped, validated and bounded by trip dates
+01:37 +130: TripMate_V8/test/v8_notification_test.dart: Sync is serialized, skips identical plans, and never requests permission
+01:37 +131: TripMate_V8/test/v8_notification_test.dart: Editing, completing, deleting and sign-out replace the native plan
+01:37 +132: TripMate_V8/test/v8_notification_test.dart: Bridge failures are visible and retry the same plan
+01:37 +133: TripMate_V8/test/v8_notification_test.dart: Browser stores reminder data without claiming native delivery
+01:37 +134: TripMate_V8/test/v8_notification_test.dart: Reminder permissions need a tap and dark layout scrolls at 320px with large text
+01:41 +135: TripMate_V8/test/m01_profile_test.dart: Account profile email is read-only and metadata saves without losing trips
+01:49 +136: TripMate_V8/test/m01_profile_test.dart: Failed profile save remains editable and preserves the account at 320px
+01:55 +137: All tests passed!

@@ -1,0 +1,34 @@
+name: tripmate
+description: TripMate - collaborative travel planning, accounts and live services.
+publish_to: 'none'
+version: 8.5.0+13
+environment:
+  sdk: ^3.13.5
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5
+  supabase_flutter: ^2.18.5
+  flutter_map: ^8.4.0
+  geolocator: ^14.2.0
+  latlong2: ^0.10.1
+  http: ^1.7.0
+  url_launcher: ^6.3.3
+  shared_preferences: ^2.5.6
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/branding/
+  fonts:
+    - family: TripMateSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans.ttf
+    - family: TripMateEditorial
+      fonts:
+        - asset: assets/fonts/DMSerifDisplay.ttf

@@ -1,0 +1,7 @@
+# Copy to android/key.properties only when preparing your own signed release.
+# Keep the real file and keystore private. Do not include them in a project zip.
+storePassword=REPLACE_WITH_YOUR_KEYSTORE_PASSWORD
+keyPassword=REPLACE_WITH_YOUR_KEY_PASSWORD
+keyAlias=upload
+# Absolute Windows paths should use forward slashes.
+storeFile=C:/Users/YOUR_NAME/tripmate-upload-keystore.jks
